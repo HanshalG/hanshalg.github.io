@@ -7,7 +7,7 @@ const status=document.querySelector('[role=status]'),key=location.hash.slice(1)
 if(!/^[a-zA-Z0-9_-]{43}$/.test(key)){status.textContent='Use the complete private link to open this reader.';return}
 try{
 const k=await crypto.subtle.importKey('raw',Uint8Array.from(atob(key.replace(/-/g,'+').replace(/_/g,'/')+'='),s=>s.charCodeAt(0)),'AES-GCM',false,['decrypt'])
-const r=await fetch('./data.bin',{referrerPolicy:'no-referrer'})
+const r=await fetch('./data.bin?v=af5aaf6ca78b',{referrerPolicy:'no-referrer'})
 if(!r.ok)throw Error()
 const data=new Uint8Array(await r.arrayBuffer())
 const clear=await crypto.subtle.decrypt({name:'AES-GCM',iv:data.slice(0,12)},k,data.slice(12))
