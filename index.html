@@ -3,7 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Hanshal Goyal works on post-training at Mantic. Research interests include reinforcement learning, Bayesian inference, and AI for science.">
+  <meta name="description" content="Hanshal Goyal works on post-training language models for forecasting at Mantic in London. Research interests include reinforcement learning and decision making under uncertainty.">
+  <link rel="canonical" href="https://hanshal.world/">
+  <meta name="theme-color" content="#f7f8fa">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Hanshal Goyal">
+  <meta property="og:description" content="Hanshal Goyal works on post-training language models for forecasting at Mantic in London. Research interests include reinforcement learning and decision making under uncertainty.">
+  <meta property="og:url" content="https://hanshal.world/">
+  <meta property="og:image" content="https://hanshal.world/assets/alpine-watercolor.jpg">
+  <meta property="og:image:alt" content="Watercolor of an alpine valley beneath lavender peaks">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:creator" content="@hanshalgoyal">
   <title>Hanshal Goyal</title>
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon.png">
   <link rel="icon" type="image/svg+xml" sizes="any" href="assets/favicon.svg?v=serif">
@@ -11,84 +21,143 @@
 :root {
   color-scheme: light;
   font-family: Charter, "Bitstream Charter", "Sitka Text", Georgia, serif;
-  color: #2c3241;
+  color: #292f40;
   background: #f7f8fa;
   --ink: #354563;
-  --muted: #535e70;
-  --rule: #d9dfe7;
+  --accent: #605577;
+  --muted: #505c71;
+  --rule: #d5dce6;
 }
 * { box-sizing: border-box; }
-body { margin: 0; }
-.wrap { width: min(38rem, calc(100% - 3rem)); margin-inline: auto; }
-.hero { padding-top: clamp(1.65rem, 4.3vw, 3.5rem); }
-.portrait { float: right; width: 8rem; height: auto; margin: .25rem 0 .8rem 1.5rem; border-radius: .5rem; filter: saturate(.82); }
-h1, h2, h3, p { margin: 0; }
+body, h1, h2, h3, p { margin: 0; }
+body { overflow-wrap: anywhere; container-type: inline-size; }
+::selection { color: #202939; background: #dbe4ee; }
+.wrap { width: min(38rem, 100% - clamp(2.25rem, 12vw, 3rem)); margin-inline: auto; }
+main { padding-top: clamp(1.5rem, 4.5vw, 3.5rem); }
 h1, h2 { font-family: Baskerville, "Iowan Old Style", Georgia, serif; color: var(--ink); font-weight: 400; }
-h1 { display: flex; align-items: center; font-size: clamp(2.85rem, 6vw, 3.85rem); line-height: 1.04; letter-spacing: -.038em; }
-.bio { margin-top: 1.3rem; font-size: 1.125rem; line-height: 1.55; text-wrap: pretty; }
-.bio p + p { margin-top: .8em; }
-a { color: var(--ink); text-decoration-color: #a2acbc; text-decoration-thickness: 1px; text-underline-offset: .18em; }
-a:hover { color: #634d77; text-decoration-color: currentColor; }
-a:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
-.social { display: flex; gap: .6rem 1.25rem; flex-wrap: wrap; margin-top: 1.3rem; color: var(--ink); }
+h1 { font-size: clamp(2.95rem, 3.5vw + 1.4rem, 3.85rem); line-height: 1.06; letter-spacing: -.035em; }
+.portrait {
+  float: right;
+  width: clamp(5.44rem, 40vw - 8.16rem, 8rem);
+  height: auto;
+  margin: .25rem 0 .7rem 1.5rem;
+  border-radius: .5rem;
+  filter: saturate(.82);
+}
+.bio { margin-top: 1.22rem; font-size: 1.125rem; line-height: 1.56; text-wrap: pretty; }
+.bio p + p { margin-top: .85em; }
+a {
+  color: var(--ink);
+  text-decoration-color: #8594aa;
+  text-decoration-thickness: 1px;
+  text-underline-offset: .18em;
+}
+a:hover, a:focus-visible { color: var(--accent); text-decoration-color: currentColor; }
+a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; border-radius: 2px; }
+nav { display: flex; align-items: center; flex-wrap: wrap; margin-top: .95rem; gap: 0 1.35rem; }
+nav a { display: inline-flex; align-items: center; min-height: 2.65rem; overflow-wrap: anywhere; }
+.short { display: none; }
+
+picture { display: block; margin: 1rem 0 1.55rem; }
 .valley {
   display: block;
-  width: min(121%, calc(100vw - .25rem));
+  width: min(121%, 100% + 2.5rem);
+  width: min(45.98rem, 100cqi - .25rem, 121%);
   height: auto;
-  position: relative;
-  left: 50%;
+  margin-left: 50%;
   transform: translateX(-50%);
-  margin-block: 1.7rem 1.75rem;
   background: url("data:image/webp;base64,UklGRtYAAABXRUJQVlA4IMoAAABwBQCdASowABAAPu1srlCppiQiqqgBMB2JZQAUYDVBOnITV1n22Mc3TxwaRgHyXHyi9XIcAP7628YxIJPToe/pqofCXtFz0kvRihuUc39lValZHQwAX9iS6uONxiZTpLvVwEOaXJxpXb2ul/6BChQQeBjYEPLMV1jlX3V7u5/cp5hhqnsolPfUkPZaxIKUxwh9oh1ASfTfIfJQojgTB961zetc3YnPNYa6QLNMsH1jseVmhQvPYeBh34v5vhpTkfDs6ZaBGyCKy8AA") center / 100% 100% no-repeat;
   mix-blend-mode: multiply;
   mask-image: linear-gradient(transparent, #0009 6%, black 15%, black 79%, #0009 90%, transparent 99%),
               linear-gradient(to right, transparent, #0006 3%, black 10%, black 90%, #0006 97%, transparent);
   mask-composite: intersect;
 }
-.papers { margin-top: 1.5rem; }
-h2 { display: flex; align-items: center; gap: 1.1rem; font-size: 2.05rem; font-style: italic; letter-spacing: -.025em; }
+h2 { display: flex; align-items: center; gap: 1rem; font-size: 2rem; font-style: italic; letter-spacing: -.02em; }
 h2::after { content: ""; flex: 1; border-top: 1px solid var(--rule); }
-.entries article { padding: 1.17rem 0; }
-.entries article + article { border-top: 1px solid var(--rule); }
-.meta { font: .77rem/1.55 Charter, Georgia, serif; color: #625d79; letter-spacing: .098em; }
-h3 { margin: .29rem 0 .36rem; font-size: 1.37rem; line-height: 1.19; letter-spacing: -.015em; font-weight: 400; text-wrap: balance; }
-h3 a { color: inherit; text-decoration: none; }
-h3 a:hover { text-decoration: underline; }
-.publication-arrow { width: .62em; height: .62em; color: var(--ink); }
-.entries p { font-size: .97rem; line-height: 1.4; color: var(--muted); text-wrap: pretty; }
-.entries strong { font-weight: 400; font-style: italic; }
-footer { padding: 1.6rem 0 3.5rem; font: italic .94rem Charter, Georgia, serif; color: var(--muted); }
-@media (max-width: 540px) {
-  .hero { padding-top: 1.65rem; }
-  .portrait { width: clamp(3.6rem, 16vw, 5rem); margin: 0; }
-  h1 { min-height: clamp(4.5rem, 20vw, 6.25rem); font-size: clamp(1.9rem, 10.9vw, 3.85rem); }
-  .bio { clear: both; }
-  .social { font-size: .96rem; }
-  .social a:first-child { flex-basis: 100%; }
-  .valley { margin-block: 1.3rem 1.5rem; }
+article { position: relative; padding: 1.35rem 0; }
+article + article { border-top: 1px solid var(--rule); }
+.meta { display: flex; gap: 1rem; font-size: .78rem; line-height: 1.5; color: var(--accent); letter-spacing: .09em; }
+time { font-variant-numeric: lining-nums tabular-nums; }
+h3 { margin: .32rem 0 .38rem; font-size: 1.4rem; line-height: 1.23; letter-spacing: -.015em; font-weight: 400; text-wrap: balance; }
+h3 a { position: relative; display: block; padding-right: 1.8rem; color: inherit; text-decoration: none; }
+h3 svg { position: absolute; right: .1rem; top: .27em; color: var(--ink); }
+h3 a:is(:hover, :focus-visible) { text-decoration: underline; text-decoration-thickness: 1px; }
+h3 a:is(:hover, :focus-visible) svg { color: inherit; }
+article p { font-size: 1rem; line-height: 1.45; color: var(--muted); text-wrap: pretty; }
+article strong { font-weight: 400; font-style: italic; color: var(--ink); }
+footer { border-top: 1px solid var(--rule); padding: 1.4rem 0 2.8rem; font-size: .95rem; font-style: italic; color: var(--muted); }
+@media (max-width: 34rem) {
+  .portrait { width: clamp(3.5rem, 16vw, 5.4rem); margin: 0 0 0 .7rem; }
+  h1 { display: flex; align-items: center; min-height: clamp(4.375rem, 20vw, 6.75rem); font-size: clamp(1.9rem, 10.7vw, 2.95rem); }
+  .bio { clear: both; font-size: 1.0875rem; margin-top: 1.1rem; }
+  nav { gap: 0 clamp(.7rem, 4vw, 1.35rem); font-size: .985rem; }
+  nav a { min-height: 2.75rem; }
+  .address { display: none; }
+  .short { display: inline; }
+  picture { margin-block: .65rem 1.25rem; }
+  h2 { font-size: 1.87rem; }
   h3 { font-size: 1.28rem; }
+  article { padding-block: 1.1rem; }
+  .meta { font-size: .75rem; letter-spacing: .07em; gap: .7rem; }
 }
-@media (max-width: 480px) {
-  .bio { font-size: 1.1rem; }
+@container (max-width: 17rem) {
+  .portrait { float: none; display: block; margin-bottom: .65rem; }
+  h1 { min-height: 0; font-size: 1.65rem; }
+  .meta { display: block; }
+  time { display: block; }
 }
-</style>
+  </style>
   <script data-goatcounter="https://hanshalg.goatcounter.com/count" async fetchpriority="low" src="https://gc.zgo.at/count.js"></script>
 </head>
 <body>
-<main id="top" class="wrap">
-  <section id="about" class="hero" aria-labelledby="name">
-    <img class="portrait" src="assets/hanshal.jpg" width="320" height="400" alt="Hanshal Goyal">
-    <h1 id="name">Hanshal Goyal</h1>
-    <div class="bio"><p>I’m a Member of Technical Staff at <a href="https://www.mantic.com/" target="_blank" rel="noopener noreferrer">Mantic</a>, where I work on post-training language models for forecasting. I co-led the training of <a href="https://thinkingmachines.ai/news/training-a-scalable-forecasting-agent/" target="_blank" rel="noopener noreferrer">Scout</a>, our frontier forecasting model, in collaboration with <a href="https://thinkingmachines.ai" target="_blank" rel="noopener noreferrer">Thinking Machines</a>.</p><p>Previously, I worked on sequential Bayesian experimental design with <a href="https://oatml.cs.ox.ac.uk/" target="_blank" rel="noopener noreferrer">OATML</a> during my year as a visiting student at <a href="https://www.ox.ac.uk/" target="_blank" rel="noopener noreferrer">Oxford</a>. I’m currently on leave from <a href="https://www.brown.edu/" target="_blank" rel="noopener noreferrer">Brown</a>, where I study Physics.</p><p>I’m broadly interested in reinforcement learning, decision making under uncertainty, generalisation and AI for scientific discovery. I want to work on technologies that fundamentally empower humans to be their best selves.</p><p>I grew up in Melbourne, Australia, and am currently based in London. I love travelling, music, cricket and learning about physics, philosophy, history and politics.</p></div>
-    <div class="social"><a href="mailto:hanshalgoyal@gmail.com">hanshalgoyal [at] gmail [dot] com</a><a href="https://x.com/hanshalgoyal" target="_blank" rel="noopener noreferrer">X · @hanshalgoyal</a><a href="https://www.linkedin.com/in/hanshal-goyal-54bba8262/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
-  </section>
-  <picture>
-    <source type="image/webp"
-            srcset="assets/alpine-480.webp 480w, assets/alpine-768.webp 768w, assets/alpine-1152.webp 1152w, assets/alpine-1440.webp 1440w"
-            sizes="min(45.98rem, calc(121vw - 3.63rem), calc(100vw - .25rem))">
-    <img class="valley" fetchpriority="high" src="assets/alpine-watercolor.jpg" width="1440" height="480" alt="Watercolor of an alpine valley with wildflowers and wooden chalets beneath lavender peaks.">
-  </picture>
-  <section id="publications" class="chapter papers"><div class="label"><h2>Selected work</h2></div><div class="entries">
-<article><div class="meta">2026 &nbsp; THINKING MACHINES</div><h3><a href="https://thinkingmachines.ai/news/training-a-scalable-forecasting-agent/" target="_blank" rel="noopener noreferrer">Training a Scalable Forecasting Agent&nbsp;<svg class="publication-arrow" aria-hidden="true" focusable="false" viewBox="0 0 16 16" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.25"><path d="M2 14 13 3M7 3h6v6"/></svg></a></h3><p><strong>H. Goyal</strong> and S. Jeen (equal contributors), and the Mantic team</p></article>
-<article><div class="meta">2026 &nbsp; JOURNAL OF INSTRUMENTATION</div><h3><a href="https://doi.org/10.1088/1748-0221/21/08/C08015" target="_blank" rel="noopener noreferrer">Machine <span style="white-space: nowrap">learning-based</span> reconstruction for resistive silicon sensors&nbsp;<svg class="publication-arrow" aria-hidden="true" focusable="false" viewBox="0 0 16 16" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.25"><path d="M2 14 13 3M7 3h6v6"/></svg></a></h3><p>A. Aoki, G. Barone, L. Diehl, G. Giacomini, E. L. Gkougkousis, <strong>H. Goyal</strong>, et al.</p></article>
-</div></section></main><footer class="wrap"><span>Hanshal Goyal · 2026</span></footer></body></html>
+  <main id="top" class="wrap">
+    <section id="about" aria-labelledby="name">
+      <img class="portrait" src="assets/hanshal.jpg" width="320" height="400" alt="" fetchpriority="high">
+      <h1 id="name">Hanshal Goyal</h1>
+      <div class="bio">
+        <p>I’m a Member of Technical Staff at <a href="https://mantic.com/" target="_blank" rel="noopener noreferrer">Mantic</a>, where I work on post-training language models for forecasting. I co-led the training of <a href="https://thinkingmachines.ai/news/training-a-scalable-forecasting-agent/" target="_blank" rel="noopener noreferrer">Scout</a>, our frontier forecasting model, in collaboration with <a href="https://thinkingmachines.ai" target="_blank" rel="noopener noreferrer">Thinking Machines</a>.</p>
+        <p>Previously, I worked on sequential Bayesian experimental design with <a href="https://oatml.cs.ox.ac.uk/" target="_blank" rel="noopener noreferrer">OATML</a> during my year as a visiting student at <a href="https://www.ox.ac.uk/" target="_blank" rel="noopener noreferrer">Oxford</a>. I’m currently on leave from <a href="https://www.brown.edu/" target="_blank" rel="noopener noreferrer">Brown</a>, where I study Physics.</p>
+        <p>I’m broadly interested in reinforcement learning, decision making under uncertainty, generalisation and AI for scientific discovery. I want to work on technologies that fundamentally empower humans to be their best selves.</p>
+        <p>I grew up in Melbourne, Australia, and am currently based in London. I love travelling, music, cricket and learning about physics, philosophy, history and politics.</p>
+      </div>
+      <nav aria-label="Contact">
+        <a href="mailto:hanshalgoyal@gmail.com"><span class="address">hanshalgoyal [at] gmail [dot] com</span><span class="short">Email</span></a>
+        <a href="https://x.com/hanshalgoyal" target="_blank" rel="noopener noreferrer">X · @hanshalgoyal</a>
+        <a href="https://www.linkedin.com/in/hanshal-goyal-54bba8262/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </nav>
+    </section>
+
+    <picture>
+      <source type="image/webp"
+              srcset="assets/alpine-480.webp 480w, assets/alpine-768.webp 768w, assets/alpine-1152.webp 1152w, assets/alpine-1440.webp 1440w"
+              sizes="min(45.98rem, calc(100vw - .25rem))">
+      <img class="valley" src="assets/alpine-watercolor.jpg" width="1440" height="480" alt="">
+    </picture>
+
+    <section id="publications" aria-labelledby="work">
+      <h2 id="work">Selected work</h2>
+      <article>
+        <div class="meta"><time datetime="2026">2026</time> THINKING MACHINES</div>
+        <h3>
+          <a href="https://thinkingmachines.ai/news/training-a-scalable-forecasting-agent/" target="_blank" rel="noopener noreferrer">
+            Training a Scalable Forecasting Agent
+            <svg aria-hidden="true" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 13.5 13.5 2.5M4 2.5h9.5V12"/></svg>
+          </a>
+        </h3>
+        <p><strong>H.&nbsp;Goyal</strong> and S.&nbsp;Jeen (equal contributors) with the Mantic team</p>
+      </article>
+      <article>
+        <div class="meta"><time datetime="2026">2026</time> JOURNAL OF INSTRUMENTATION</div>
+        <h3>
+          <a href="https://doi.org/10.1088/1748-0221/21/08/C08015" target="_blank" rel="noopener noreferrer">
+            Machine learning‑based reconstruction for resistive silicon sensors
+            <svg aria-hidden="true" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 13.5 13.5 2.5M4 2.5h9.5V12"/></svg>
+          </a>
+        </h3>
+        <p>A.&nbsp;Aoki, G.&nbsp;Barone, L.&nbsp;Diehl, G.&nbsp;Giacomini, E.&nbsp;L.&nbsp;Gkougkousis, <strong>H.&nbsp;Goyal</strong>, et&nbsp;al.</p>
+      </article>
+    </section>
+  </main>
+  <footer class="wrap">Hanshal Goyal · 2026</footer>
+</body>
+</html>
